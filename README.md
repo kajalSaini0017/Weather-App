@@ -23,6 +23,8 @@ This app allows users to search for any city and get real-time weather details.
    - Temperature
    - Wind Speed
    - Humidity
+## Live Link
+[https://weathersearcha.netlify.app/](https://weathersearcha.netlify.app/)
 
 ## Screenshots 📸
 ![Weather Screenshot](./Weather-App-Preview.jpeg)
